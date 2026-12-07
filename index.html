@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Фрукти</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      margin: 20px;
+    }
+
+    /* светлый фон у всего списка */
+    .fruits-list {
+      list-style-position: inside;
+      background-color: #f4d6dc;
+      padding: 20px;
+      width: 420px;
+    }
+
+    /* один элемент списка */
+    .fruits-list li {
+      background-color: #c97385;
+      color: #ffffff;
+      padding: 8px 12px;
+      margin-bottom: 8px;
+    }
+
+    .fruits-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    /* темнее фон только под текстом */
+    .fruits-list li span {
+      background-color: #9e4c5e;
+      padding: 3px 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <ol class="fruits-list">
+    <li><span>Apple</span></li>
+    <li><span>Orange</span></li>
+    <li><span>Pineapple</span></li>
+    <li><span>Pear</span></li>
+    <li><span>Cherry</span></li>
+  </ol>
+
+</body>
+</html>
